@@ -213,7 +213,6 @@ export async function getPresetResults(
       JSON.stringify(r.geometry) === JSON.stringify(req.geometry) &&
       r.start === req.start &&
       r.baseline === req.baseline &&
-      r.end.slice(0, 7) === req.end.slice(0, 7) &&
       r.end <= req.end
     return same ? file : null
   } catch (e) {
